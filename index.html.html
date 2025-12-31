@@ -1,0 +1,237 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Dakshu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+  background:linear-gradient(135deg,#ffd1dc,#c1f0f6);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  overflow:hidden;
+}
+
+.card{
+  background:rgba(255,255,255,0.93);
+  backdrop-filter:blur(12px);
+  border-radius:22px;
+  max-width:720px;
+  width:100%;
+  padding:34px;
+  text-align:center;
+  box-shadow:0 25px 45px rgba(0,0,0,0.18);
+  animation:fadeIn 1.2s ease;
+}
+
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:2.3rem;
+  color:#e91e63;
+  margin-bottom:14px;
+}
+
+p{
+  font-size:1.05rem;
+  color:#444;
+  line-height:1.9;
+  margin-bottom:16px;
+}
+
+.heart{
+  font-size:2.7rem;
+  animation:beat 1.2s infinite;
+}
+
+button{
+  background:linear-gradient(135deg,#ff5f9e,#ff8fa3);
+  border:none;
+  color:white;
+  padding:14px 34px;
+  font-size:1rem;
+  border-radius:30px;
+  cursor:pointer;
+  margin:8px;
+  transition:0.3s;
+  box-shadow:0 10px 22px rgba(0,0,0,0.25);
+}
+
+button:hover{transform:translateY(-3px);}
+.hidden{display:none;}
+.options{display:flex;flex-direction:column;}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(25px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.25);}
+}
+
+/* Heart Confetti */
+.confetti{
+  position:fixed;
+  font-size:18px;
+  top:-10px;
+  animation:fall 3.5s linear infinite;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="the-night-we-met.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Page 1 -->
+<div class="card" id="page1">
+  <div class="heart">❤️</div>
+  <h1>For my Dakshu</h1>
+  <p>Wanted to confess something.</p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 2 -->
+<div class="card hidden" id="page2">
+  <h1>Dakshata 🌸</h1>
+  <p>
+    28 March 2022 -- zindagi me pehli baar tumse mila.  
+    Tab socha nahi tha ki tum itni important ban jaogi.
+  </p>
+  <p>
+    27 October 2025 -- jab humari baat phir se restart hui,  
+    jaise kahani ko second chance mila ho.
+  </p>
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- Page 3 -->
+<div class="card hidden" id="page3">
+  <h1>About You ✨</h1>
+  <p>
+    Tumhari height -- bilkul perfect.  
+    Jaise meri aankhon ke liye hi bani ho.
+  </p>
+  <p>
+    Tumhari baatein mujhe genuinely bahut pasand hain.  
+    Tum simple si baat ko bhi special bana deti ho.
+  </p>
+  <p>
+    Tum loud nahi ho -- tum peaceful ho.  
+    Aur mujhe wahi chahiye.
+  </p>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- Page 4 -->
+<div class="card hidden" id="page4">
+  <h1>More Reasons 💖</h1>
+  <p>
+    Tumhara nature, tumhari innocence,  
+    aur tumhara real hona -- sab rare hai.
+  </p>
+  <p>
+    Tum wo ho jinke saath silence bhi awkward nahi lagta.
+  </p>
+  <p>
+    Tumhari presence meri life ko thoda soft,  
+    thoda better bana deti hai.
+  </p>
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- Page 5 -->
+<div class="card hidden" id="page5">
+  <h1>My Feelings 💫</h1>
+  <p>
+    Main perfect nahi hoon,  
+    par jo bhi feel karta hoon wo real hai.
+  </p>
+  <p>
+    Dakshata, will you be meri favorite person,  
+    meri safest place,  
+    aur meri sabse khoobsurat choice?
+  </p>
+
+  <div class="options">
+    <button onclick="yes()">Yes 💖</button>
+    <button onclick="yes()">Obviously Yes 😌</button>
+    <button onclick="yes()">Hamesha Yes 🫶</button>
+  </div>
+</div>
+
+<!-- Page 6 -->
+<div class="card hidden" id="page6">
+  <div class="heart">💍</div>
+  <h1>Congratulations Dakshata 🎉</h1>
+
+  <p><b>You are officially Shashvat's girlfriend 💖</b></p>
+
+  <p>
+    Main tumse ye vaade karta hoon --
+    tumhari baaton ko sununga,  
+    tumhari space aur dreams ki respect karunga,  
+    galat hua toh ego nahi pyaar choose karunga,  
+    aur har din tumhe choose karta rahunga.
+  </p>
+
+  <p>
+    I started with sharing my blazer with you  
+    and will end with sharing wedding rings. 💍
+  </p>
+
+  <button onclick="restart()">Repeat 🔁</button>
+</div>
+
+<script>
+let current=1;
+
+function nextPage(){
+  if(current===1){
+    document.getElementById("bgMusic").play();
+  }
+  document.getElementById("page"+current).classList.add("hidden");
+  current++;
+  document.getElementById("page"+current).classList.remove("hidden");
+}
+
+function yes(){
+  document.getElementById("page5").classList.add("hidden");
+  document.getElementById("page6").classList.remove("hidden");
+  launchHearts();
+}
+
+function restart(){
+  location.reload();
+}
+
+function launchHearts(){
+  const hearts=["❤️","💖","💕","💘"];
+  for(let i=0;i<120;i++){
+    const h=document.createElement("div");
+    h.className="confetti";
+    h.innerText=hearts[Math.floor(Math.random()*hearts.length)];
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=(Math.random()*2+2)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),4000);
+  }
+}
+</script>
+
+</body>
+</html>
